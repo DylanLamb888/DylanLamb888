@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner-2026.gif" alt="Dylan Lamb with Lambo, a pixel lamb" width="100%">
+  <img src="banner-aligned.gif" alt="Dylan Lamb with Lambo, a pixel lamb" width="100%">
 </p>
 
 ### Hi, I’m Dylan.
